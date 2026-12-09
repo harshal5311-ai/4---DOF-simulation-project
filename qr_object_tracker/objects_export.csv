@@ -1,0 +1,4 @@
+object_id,name,category,location,extra,first_seen,last_seen,scan_count
+OBJ-001,Laptop,Electronics,Lab 1,{},2026-10-23T15:21:48,2026-10-23T15:30:17,2
+OBJ-002,Microscope,Equipment,Lab 2,{},2026-10-23T15:29:52,2026-10-23T15:29:52,1
+OBJ-003,Toolbox,Tools,Storage Room,{},2026-10-23T15:30:01,2026-10-23T15:30:01,1

@@ -1,0 +1,5 @@
+id,object_id,raw,scanned_at
+1,OBJ-001,raw-test,2026-10-23T15:21:48
+2,OBJ-002,"{""id"": ""OBJ-002"", ""name"": ""Microscope"", ""category"": ""Equipment"", ""location"": ""Lab 2""}",2026-10-23T15:29:52
+3,OBJ-003,"{""id"": ""OBJ-003"", ""name"": ""Toolbox"", ""category"": ""Tools"", ""location"": ""Storage Room""}",2026-10-23T15:30:01
+4,OBJ-001,"{""id"": ""OBJ-001"", ""name"": ""Laptop"", ""category"": ""Electronics"", ""location"": ""Lab 1""}",2026-10-23T15:30:17
